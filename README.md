@@ -5,6 +5,6 @@ Homepage, Privacy Policy and Terms of Service of **CutScene Hub Postagem**, the 
 
 Static site served by Firebase Hosting. Every push to `main` deploys automatically.
 
-- `index.html`: homepage
-- `privacy.html`: Privacy Policy
-- `terms.html`: Terms of Service
+- `public/index.html`: homepage
+- `public/privacy.html`: Privacy Policy
+- `public/terms.html`: Terms of Service
